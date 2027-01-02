@@ -35,13 +35,20 @@ body:
   - type: dropdown
     id: dongle
     attributes:
-      label: "동글 사용 여부"
-      description: "무선 Android Auto 연결에 별도 동글을 사용하셨나요? **O** (사용) · **X** (미사용)"
+      label: "와이파이 동글 사용 여부"
       options:
         - "O"
-        - "X"
+        - "X (차량 순정 핫스팟)"
     validations:
       required: true
+  - type: input
+    id: dongle_product
+    attributes:
+      label: "와이파이 동글 제품명"
+      description: "위에서 **O**를 선택한 경우에만 사용한 동글의 이름을 적어 주세요."
+      placeholder: "제품명 또는 모델명"
+    validations:
+      required: false
   - type: markdown
     attributes:
       value: |
