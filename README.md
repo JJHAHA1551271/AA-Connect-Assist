@@ -125,7 +125,7 @@ NEMESIS-logs/
 
 ## 라이선스
 
-[1.0.0 소스 코드](https://github.com/JJHAHA1551271/AA-Connect-Assist/releases/download/1.0.0/AA-Connect-Assist-1.0.0-source.zip)를 포함한 AA Connect Assist의 자체 코드는 [GNU GPL v3.0](./LICENSE) (`GPL-3.0-only`)에 따라 배포합니다.
+[1.0.0 소스 코드](https://github.com/JJHAHA1551271/AA-Connect-Assist/releases/download/1.0.0/AA-Connect-Assist-1.0.0-source.zip)를 포함한 AA Connect Assist의 자체 코드는 [GNU AGPL v3.0](./LICENSE) (`AGPL-3.0-only`)에 따라 배포합니다.
 
 외부 구성 요소에는 각 저작권자의 라이선스가 적용됩니다.
 
