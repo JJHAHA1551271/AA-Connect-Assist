@@ -1,12 +1,11 @@
 name: "차량 작동 여부 제보 / Vehicle report"
 description: "무선 Android Auto 자동 연결과 화면 전환 결과를 알려 주세요."
-title: "제조사 차명 (차종 코드) 연식 / V000(YYMMDD)"
 labels: ["vehicle-report"]
 body:
   - type: markdown
     attributes:
       value: |
-        제보 차량에 맞게 제목을 바꿔 주세요. 펌웨어는 제목에서만 버전과 날짜로 줄여 적어 주세요.
+        **추천 제목 형식** · 제조사 차명 (차종 코드) 연식 / V000(YYMMDD)
 
         **제목 예시** · 현대 쏘나타 하이브리드 (DN8) 2022 / V040(261103)
 
