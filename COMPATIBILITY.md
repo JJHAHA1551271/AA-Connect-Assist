@@ -44,7 +44,7 @@
     <tr>
       <td>니로</td>
       <td><strong>플러그인 하이브리드 (DE)</strong><br>2020</td>
-      <td><code>DEPEPHEV.KOR</code><br>알 수 없음</td>
+      <td><code>DEPEPHEV.KOR</code><br><code>알 수 없음</code></td>
       <td>❌️ 1.0.0<br>로그 수집 중</td>
     </tr>
   </tbody>
