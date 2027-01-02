@@ -13,6 +13,8 @@
 <p align="center">
   <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/releases">다운로드 · Releases</a>
   &nbsp; | &nbsp;
+  <a href="./COMPATIBILITY.md">호환 차량 · Compatibility</a>
+  &nbsp; | &nbsp;
   <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues">질문 및 제보 · Issues</a>
 </p>
 
@@ -43,14 +45,7 @@ Wi-Fi나 블루투스를 강제로 껐다 켜거나 안드로이드 오토 화�
 | 무선 Android Auto | 지원 대상 |
 | 무선 Apple CarPlay | 지원 대상 아님 |
 
-<details>
-<summary>확인된 차량</summary>
-
-| 차종 | 펌웨어 | 설치 버전 | 성공 여부 |
-| --- | --- | --- | --- |
-| 현대 쏘나타 하이브리드 (DN8) 2022 대한민국 | V040 261103 | 1.0.0 | O |
-
-</details>
+[차량별 호환성](./COMPATIBILITY.md)에서 차종과 펌웨어별로 자동 연결 및 화면 전환 결과를 확인할 수 있습니다.
 
 > [!CAUTION]
 > 차량 제한을 따로 두지는 않았지만 모든 차량에서 정상 작동한다는 의미는 아니며 실제 적용에는 차량의 순정 GPM 코드와 LivePatch 호환성이 필요합니다.
@@ -98,7 +93,7 @@ NEMESIS-logs/
 - `aa-connect-assist.log`: 연결 준비 상태와 신호 재전송 기록
 - `livepatch-local.aa.connect-assist.log`: 패치 적용 및 충돌 확인 기록
 
-연결이 정상적으로 된 차량도 [Issues](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues)에 제보해 주시면 호환성 검증에 도움이 됩니다.
+자동 연결에 성공한 경우에도 [차량 제보 양식](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/new?template=01-vehicle-report.yml)으로 결과를 알려 주시면 호환성 확인에 도움이 됩니다.
 
 **전체 로그에는 개인정보가 포함될 수 있으므로 공개 제보 전에 내용을 확인하고 필요한 파일만 첨부해 주세요.**
 
