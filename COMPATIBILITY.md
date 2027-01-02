@@ -11,17 +11,21 @@
   <thead>
     <tr>
       <th width="88">차종</th>
-      <th width="252">세부•연식</th>
+      <th width="252">세부</th>
       <th width="120">펌웨어</th>
       <th width="180">상태</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>쏘나타</td>
-      <td>하이브리드 (DN8) 2022</td>
-      <td><code>DN822HEV</code></td>
-      <td>✅️V040.261103 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a></td>
+      <td rowspan="2">쏘나타</td>
+      <td>하이브리드 (DN8)</td>
+      <td rowspan="2"><code>DN822HEV</code></td>
+      <td>✅️ V040.261103</td>
+    </tr>
+    <tr>
+      <td>2022</td>
+      <td>✅️ 1.0.0 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a></td>
     </tr>
   </tbody>
 </table>
@@ -35,17 +39,21 @@
   <thead>
     <tr>
       <th width="88">차종</th>
-      <th width="252">세부•연식</th>
+      <th width="252">세부</th>
       <th width="120">펌웨어</th>
       <th width="180">상태</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>니로</td>
-      <td>플러그인 하이브리드 (DE) 2020</td>
-      <td>—</td>
-      <td>☑️</td>
+      <td rowspan="2">니로</td>
+      <td>플러그인 하이브리드 (DE)</td>
+      <td rowspan="2">—</td>
+      <td>☑️ 알 수 없음</td>
+    </tr>
+    <tr>
+      <td>2020</td>
+      <td title="AA Connect Assist 1.0.0 작동 정보 없음">❌️ 1.0.0</td>
     </tr>
   </tbody>
 </table>
