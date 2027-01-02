@@ -6,7 +6,7 @@
 
 | 차량 | 펌웨어 | AA Connect Assist | 자동 연결 | 자동 전환 | 제보 |
 | --- | --- | --- | :---: | :---: | --- |
-| 현대 쏘나타 하이브리드 (DN8)<br>2022 · 대한민국 | `DN822HEV.KOR.0000.V040.001.261103` | `1.0.0` | O | O | [#2](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2) |
+| 현대 쏘나타 하이브리드 (DN8)<br>2022 | `DN822HEV.KOR.0000.V040.001.261103` | `1.0.0` | O | O | [#2](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2) |
 
 ## 작동 여부를 기록하는 방법
 

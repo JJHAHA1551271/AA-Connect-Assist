@@ -25,13 +25,6 @@ body:
     validations:
       required: true
   - type: input
-    id: country
-    attributes:
-      label: "국가"
-      placeholder: "대한민국"
-    validations:
-      required: true
-  - type: input
     id: firmware
     attributes:
       label: "펌웨어"
