@@ -52,6 +52,30 @@
 
 </details>
 
+<details open>
+<summary><strong>제네시스</strong></summary>
+
+<table>
+  <thead>
+    <tr>
+      <th width="88">차종</th>
+      <th width="252">세부</th>
+      <th width="144">펌웨어</th>
+      <th width="156">상태</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-</td>
+      <td><strong>-</strong><br>-</td>
+      <td><code>-</code><br><code>-</code></td>
+      <td>-<br>-</td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
 ## 작동 여부를 기록하는 방법
 
 시동을 걸거나 헤드유닛을 재부팅한 뒤 두 항목을 각각 확인해 주세요. 작동하면 **O**, 작동하지 않으면 **X**를 선택합니다.
