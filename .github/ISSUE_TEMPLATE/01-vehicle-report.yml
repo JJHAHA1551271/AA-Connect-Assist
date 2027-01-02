@@ -1,0 +1,102 @@
+name: "차량 작동 여부 제보 / Vehicle report"
+description: "무선 Android Auto 자동 연결과 화면 전환 결과를 알려 주세요."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **제목 예시** · 현대 쏘나타 하이브리드 (DN8) 2022 / V040(261103)
+
+        ## 하드웨어 정보
+  - type: input
+    id: vehicle
+    attributes:
+      label: "차종"
+      placeholder: "현대 쏘나타 하이브리드 (DN8)"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: "연식"
+      placeholder: "2022"
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: "국가"
+      placeholder: "대한민국"
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: "펌웨어"
+      placeholder: "V040(261103)"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        ## 소프트웨어 정보
+        설치한 버전을 적어 주세요.
+  - type: input
+    id: nemesis
+    attributes:
+      label: "NEMESIS"
+      placeholder: "1.18.0"
+    validations:
+      required: true
+  - type: input
+    id: enable
+    attributes:
+      label: "Enable Wireless Features"
+      placeholder: "2.0.12"
+    validations:
+      required: true
+  - type: input
+    id: improve
+    attributes:
+      label: "Wireless CarPlay and Improved Android Auto"
+      placeholder: "1.0.31"
+    validations:
+      required: true
+  - type: input
+    id: aca_version
+    attributes:
+      label: "AA Connect Assist"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        ## 작동 여부
+        시동을 걸거나 헤드유닛을 재부팅한 뒤의 결과를 선택해 주세요. **O** (예) · **X** (아니요)
+  - type: dropdown
+    id: auto_connect
+    attributes:
+      label: "자동 연결 여부"
+      description: "직접 연결 버튼을 누르지 않아도 무선 Android Auto가 연결됐나요?"
+      options:
+        - "O"
+        - "X"
+    validations:
+      required: true
+  - type: dropdown
+    id: auto_switch
+    attributes:
+      label: "자동 전환 여부"
+      description: "직접 아이콘을 누르지 않아도 Android Auto 화면이 열렸나요?"
+      options:
+        - "O"
+        - "X"
+    validations:
+      required: true
+  - type: textarea
+    id: comments
+    attributes:
+      label: "하실 말씀"
+      placeholder: "추가로 전할 내용이 있을 때만 적어 주세요."
+    validations:
+      required: false
