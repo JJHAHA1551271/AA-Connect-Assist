@@ -49,7 +49,7 @@
     <tr>
       <td rowspan="2">니로</td>
       <td>플러그인 하이브리드 (DE)</td>
-      <td>—</td>
+      <td><code>DEPEPHEV.KOR</code></td>
       <td>❌️ 1.0.0</td>
     </tr>
     <tr>
