@@ -18,15 +18,10 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">쏘나타</td>
-      <td>하이브리드 (DN8)</td>
-      <td><code>DN822HEV.KOR</code></td>
-      <td>✅️ 1.0.0 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a></td>
-    </tr>
-    <tr>
-      <td>2022</td>
-      <td><code>V040.261103</code></td>
-      <td>순정 핫스팟</td>
+      <td>쏘나타</td>
+      <td><strong>하이브리드 (DN8)</strong><br>2022</td>
+      <td><code>DN822HEV.KOR</code><br><code>V040.261103</code></td>
+      <td>✅️ 1.0.0 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a><br>순정 핫스팟</td>
     </tr>
   </tbody>
 </table>
@@ -47,15 +42,10 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2">니로</td>
-      <td>플러그인 하이브리드 (DE)</td>
-      <td><code>DEPEPHEV.KOR</code></td>
-      <td>❌️ 1.0.0</td>
-    </tr>
-    <tr>
-      <td>2020</td>
-      <td>알 수 없음</td>
-      <td>로그 수집 중</td>
+      <td>니로</td>
+      <td><strong>플러그인 하이브리드 (DE)</strong><br>2020</td>
+      <td><code>DEPEPHEV.KOR</code><br>알 수 없음</td>
+      <td>❌️ 1.0.0<br>로그 수집 중</td>
     </tr>
   </tbody>
 </table>
