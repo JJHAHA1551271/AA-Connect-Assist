@@ -118,24 +118,30 @@ NEMESIS-logs/
 
 [증상별 확인 방법](./TROUBLESHOOTING.md)
 
-## 기여자
+## 감사의 말
+
+- [NEMESIS](https://github.com/xwtk/hmg_nemesis) — xwtk 님, Gen5W에서 패키지를 개발하고 적용할 수 있는 환경을 만들어 주셔서 감사합니다.
+- [Korea Projection (KP)](https://github.com/StopDragon/korea-projection) — StopDragon 님, 무선 안드로이드 오토 자동 연결 실패 시 재시도하는 방식을 참고했습니다. 감사합니다.
+
+---
+
+[차량별 호환성](./COMPATIBILITY.md) · [변경 이력](./CHANGELOG.md) · [문제 해결](./TROUBLESHOOTING.md)
+
+<details>
+<summary><a name="기여자"></a><strong>기여자</strong></summary>
 
 | 기여자 | 역할 |
 | --- | --- |
 | [JJHAHA1551271](https://github.com/JJHAHA1551271) | 프로젝트 기획·개발·실차 검증 |
 | [Codex](https://github.com/codex) | 코드 작성·분석·최적화·문서화 지원 |
 
-## 감사의 말
+</details>
 
-- [NEMESIS](https://github.com/xwtk/hmg_nemesis) — xwtk 님, Gen5W에서 패키지를 개발하고 적용할 수 있는 환경을 만들어 주셔서 감사합니다.
-- [Korea Projection (KP)](https://github.com/StopDragon/korea-projection) — StopDragon 님, 무선 안드로이드 오토 자동 연결 실패 시 재시도하는 방식을 참고했습니다. 감사합니다.
-
-## 라이선스
+<details>
+<summary><a name="라이선스"></a><strong>라이선스</strong></summary>
 
 [1.0.0 소스 코드](https://github.com/JJHAHA1551271/AA-Connect-Assist/releases/download/1.0.0/AA-Connect-Assist-1.0.0-source.zip)를 포함한 AA Connect Assist의 자체 코드는 [GNU AGPL v3.0](./LICENSE) (`AGPL-3.0-only`)에 따라 배포합니다.
 
 외부 구성 요소에는 각 저작권자의 라이선스가 적용됩니다.
 
----
-
-[차량별 호환성](./COMPATIBILITY.md) · [변경 이력](./CHANGELOG.md) · [문제 해결](./TROUBLESHOOTING.md)
+</details>
