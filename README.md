@@ -70,9 +70,9 @@ Wi-Fi나 블루투스를 강제로 껐다 켜거나 안드로이드 오토 화�
 
 | 구분 | 패키지 | 버전 |
 | --- | --- | --- |
-| 필수 | NEMESIS | 1.18.0 이상 |
-| 필수 | Enable Wireless Features | 2.0.12 이상 |
-| 필수 | Wireless CarPlay and Improved Android Auto | 1.0.31 이상 |
+| 필수 | [NEMESIS](https://github.com/xwtk/hmg_nemesis) | 1.18.0 이상 |
+| 필수 | [Enable Wireless Features](https://github.com/xwtk/wireless.projection) | 2.0.12 이상 |
+| 필수 | [Wireless CarPlay and Improved Android Auto](https://github.com/xwtk/projection.carplay-aa) | 1.0.31 이상 |
 
 > [!IMPORTANT]
 > 위 패키지들이 기본적으로 설치된 상태에서 본 패키지를 설치해야 하며 HMG-API와 함께 설치된 환경을 권장하지 않습니다.
