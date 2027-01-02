@@ -32,6 +32,16 @@ body:
       placeholder: "DN822HEV.KOR.0000.V040.001.261103"
     validations:
       required: true
+  - type: dropdown
+    id: dongle
+    attributes:
+      label: "동글 사용 여부"
+      description: "무선 Android Auto 연결에 별도 동글을 사용하셨나요? **O** (사용) · **X** (미사용)"
+      options:
+        - "O"
+        - "X"
+    validations:
+      required: true
   - type: markdown
     attributes:
       value: |
