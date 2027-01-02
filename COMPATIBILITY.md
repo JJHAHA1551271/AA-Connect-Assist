@@ -7,18 +7,48 @@
 <details open>
 <summary><strong>현대</strong></summary>
 
-| 차종 | 세부•연식 | 펌웨어 | 상태 |
-| --- | --- | --- | --- |
-| 쏘나타 | 하이브리드 (DN8) 2022 | `DN822HEV` | ✅️V040.261103 [#2](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2) |
+<table>
+  <thead>
+    <tr>
+      <th width="88">차종</th>
+      <th width="252">세부•연식</th>
+      <th width="120">펌웨어</th>
+      <th width="180">상태</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>쏘나타</td>
+      <td>하이브리드 (DN8) 2022</td>
+      <td><code>DN822HEV</code></td>
+      <td>✅️V040.261103 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a></td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
 <details open>
 <summary><strong>기아</strong></summary>
 
-| 차종 | 세부•연식 | 펌웨어 | 상태 |
-| --- | --- | --- | --- |
-| 니로 | 플러그인 하이브리드 (DE) 2020 | — | ☑️ [#65](https://github.com/StopDragon/korea-projection/issues/65 "Korea Projection 차량 제보") |
+<table>
+  <thead>
+    <tr>
+      <th width="88">차종</th>
+      <th width="252">세부•연식</th>
+      <th width="120">펌웨어</th>
+      <th width="180">상태</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>니로</td>
+      <td>플러그인 하이브리드 (DE) 2020</td>
+      <td>—</td>
+      <td>☑️</td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
