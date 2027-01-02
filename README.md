@@ -6,8 +6,6 @@
 
 <p align="center">
   현대·기아·제네시스 Gen5W 무선 안드로이드 오토 자동 연결 보완
-  <br>
-  Wireless Android Auto connection enhancement for NEMESIS
 </p>
 
 <p align="center">
