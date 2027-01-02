@@ -9,7 +9,7 @@
 
 | 차종 | 세부•연식 | 펌웨어 | 상태 |
 | --- | --- | --- | --- |
-| 쏘나타 | DN8 하이브리드 2022 | `DN822HEV` | ✅️V040.261103 [#2](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2) |
+| 쏘나타 | 하이브리드 (DN8) 2022 | `DN822HEV` | ✅️V040.261103 [#2](https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2) |
 
 </details>
 
