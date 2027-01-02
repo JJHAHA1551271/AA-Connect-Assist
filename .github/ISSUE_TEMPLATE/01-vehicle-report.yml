@@ -1,5 +1,6 @@
 name: "차량 작동 여부 제보 / Vehicle report"
 description: "무선 Android Auto 자동 연결과 화면 전환 결과를 알려 주세요."
+labels: ["vehicle-report"]
 body:
   - type: markdown
     attributes:
