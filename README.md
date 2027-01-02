@@ -118,14 +118,17 @@ NEMESIS-logs/
 
 [증상별 확인 방법](./TROUBLESHOOTING.md)
 
-## 감사의 말
+---
+
+[차량별 호환성](./COMPATIBILITY.md) · [변경 이력](./CHANGELOG.md) · [문제 해결](./TROUBLESHOOTING.md)
+
+<details>
+<summary><a name="감사의-말"></a><strong>감사의 말</strong></summary>
 
 - [NEMESIS](https://github.com/xwtk/hmg_nemesis) — xwtk 님, Gen5W에서 패키지를 개발하고 적용할 수 있는 환경을 만들어 주셔서 감사합니다.
 - [Korea Projection (KP)](https://github.com/StopDragon/korea-projection) — StopDragon 님, 무선 안드로이드 오토 자동 연결 실패 시 재시도하는 방식을 참고했습니다. 감사합니다.
 
----
-
-[차량별 호환성](./COMPATIBILITY.md) · [변경 이력](./CHANGELOG.md) · [문제 해결](./TROUBLESHOOTING.md)
+</details>
 
 <details>
 <summary><a name="기여자"></a><strong>기여자</strong></summary>
