@@ -20,7 +20,7 @@
     <tr>
       <td rowspan="2">쏘나타</td>
       <td>하이브리드 (DN8)</td>
-      <td><code>DN822HEV</code></td>
+      <td><code>DN822HEV.KOR</code></td>
       <td>✅️ 1.0.0 <a href="https://github.com/JJHAHA1551271/AA-Connect-Assist/issues/2">#2</a></td>
     </tr>
     <tr>
