@@ -26,7 +26,7 @@
     <tr>
       <td>2022</td>
       <td><code>V040.261103</code></td>
-      <td>-</td>
+      <td>순정 핫스팟</td>
     </tr>
   </tbody>
 </table>
