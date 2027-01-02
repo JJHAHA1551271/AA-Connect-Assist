@@ -118,6 +118,13 @@ NEMESIS-logs/
 
 [증상별 확인 방법](./TROUBLESHOOTING.md)
 
+## 기여자
+
+| 기여자 | 역할 |
+| --- | --- |
+| [JJHAHA1551271](https://github.com/JJHAHA1551271) | 프로젝트 기획·개발·실차 검증 |
+| [Codex](https://github.com/codex) | 코드 작성·분석·최적화·문서화 지원 |
+
 ## 감사의 말
 
 - [NEMESIS](https://github.com/xwtk/hmg_nemesis) — xwtk 님, Gen5W에서 패키지를 개발하고 적용할 수 있는 환경을 만들어 주셔서 감사합니다.
