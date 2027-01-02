@@ -38,8 +38,7 @@ AA Connect Assist는 차량 탑승 후 시동을 걸거나 헤드유닛을 재�
 
 연결 과정에서 준비 신호가 먼저 전달되고 순정 폰 프로젝션 서비스가 뒤늦게 초기화되는 경우를 감지 후 실제 연결 준비 조건이 충족되면 준비 신호를 한 번 더 전달합니다.
 
-<details>
-<summary><strong>주요 기능</strong></summary>
+## 주요 기능
 
 - 부팅 중 무선 안드로이드 오토 연결 준비 상태 감시
 - 네트워크 상태 변경 신호 감지 시 즉시 검사
@@ -51,10 +50,7 @@ AA Connect Assist는 차량 탑승 후 시동을 걸거나 헤드유닛을 재�
 
 Wi-Fi나 블루투스를 강제로 껐다 켜거나 안드로이드 오토 화면을 강제로 실행하지 않으며 실제 연결 및 화면 전환은 순정 폰 프로젝션 서비스에 맡깁니다.
 
-</details>
-
-<details>
-<summary><strong>지원 환경 및 필수 패키지</strong></summary>
+## 지원 환경 및 필수 패키지
 
 ### 지원 환경
 
@@ -81,10 +77,7 @@ Wi-Fi나 블루투스를 강제로 껐다 켜거나 안드로이드 오토 화�
 > **중요**<br>
 > 위 패키지들이 기본적으로 설치된 상태에서 본 패키지를 설치해야 하며 HMG-API와 함께 설치된 환경을 권장하지 않습니다.
 
-</details>
-
-<details>
-<summary><strong>설치 및 삭제 방법</strong></summary>
+## 설치 및 삭제 방법
 
 ### 설치 방법
 
@@ -101,10 +94,7 @@ Wi-Fi나 블루투스를 강제로 껐다 켜거나 안드로이드 오토 화�
 
 NEMESIS Manager에서 AA Connect Assist를 제거하고 헤드유닛을 재부팅하면 됩니다. 제거하면 패키지 로그도 정리될 수 있으므로 필요한 로그는 미리 USB에 복사해 주세요.
 
-</details>
-
-<details>
-<summary><strong>로그 수집 및 문제 제보</strong></summary>
+## 로그 수집 및 문제 제보
 
 문제가 발생하면 주차 상태에서 NEMESIS Manager를 실행해 다음 순서로 로그를 복사해 주세요.
 
@@ -130,15 +120,10 @@ NEMESIS-logs/
 
 [증상별 확인 방법](./TROUBLESHOOTING.md)
 
-</details>
-
-<details>
-<summary><strong>감사의 말</strong></summary>
+## 감사의 말
 
 - [NEMESIS](https://github.com/xwtk/hmg_nemesis) — xwtk 님, Gen5W에서 패키지를 개발하고 적용할 수 있는 환경을 만들어 주셔서 감사합니다.
 - [Korea Projection (KP)](https://github.com/StopDragon/korea-projection) — StopDragon 님, 무선 안드로이드 오토 자동 연결 실패 시 재시도하는 방식을 참고했습니다. 감사합니다.
-
-</details>
 
 ---
 
