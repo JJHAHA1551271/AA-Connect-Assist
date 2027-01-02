@@ -75,6 +75,16 @@ body:
       placeholder: "1.0.0"
     validations:
       required: true
+  - type: textarea
+    id: additional_packages
+    attributes:
+      label: "추가 설치 패키지"
+      description: "위 항목 외에 설치한 패키지가 있다면 각 패키지의 **이름과 버전**을 한 줄씩 적어 주세요."
+      placeholder: |-
+        KR TBT 1.2.1
+        Auto Pass 1.2.1
+    validations:
+      required: false
   - type: markdown
     attributes:
       value: |
