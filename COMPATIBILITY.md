@@ -13,6 +13,15 @@
 
 </details>
 
+<details open>
+<summary><strong>기아</strong></summary>
+
+| 차종 | 세부•연식 | 펌웨어 | 상태 |
+| --- | --- | --- | --- |
+| 니로 | 플러그인 하이브리드 (DE) 2020 | — | ☑️ [#65](https://github.com/StopDragon/korea-projection/issues/65 "Korea Projection 차량 제보") |
+
+</details>
+
 ## 작동 여부를 기록하는 방법
 
 시동을 걸거나 헤드유닛을 재부팅한 뒤 두 항목을 각각 확인해 주세요. 작동하면 **O**, 작동하지 않으면 **X**를 선택합니다.
